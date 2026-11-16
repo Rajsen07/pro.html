@@ -1,0 +1,45 @@
+<html>
+    <head>
+        <title>HOTEL ROOM BOOKING FORM</title>
+    </head>
+    <body>
+        <center>
+            <h1>HOTEL ROOM BOOKING FORM</h1>
+
+            <form action="submit_booking.php" method="post" style="border: 2px solid black; width: 500px; padding: 20px; text-align: left;">
+                <label>Name</label>
+                <input type="text" name="name" size="30"><br><br>
+
+                <label>Email</label>
+                <input type="text" name="email" size="30"><br><br>
+
+                <label>Phone No</label>
+                <input type="text" name="phone" size="30"><br><br>
+
+                <label>Check-in Date</label>
+                <input type="date" name="checkin"><br><br>
+
+                <label>Check-out Date</label>
+                <input type="date" name="checkout"><br><br>
+
+                <label>Room Type</label>
+                <select name="roomtype">
+                    <option value="single">Single</option>
+                    <option value="double">Double</option>
+                    <option value="suite">Suite</option>
+                </select><br><br>
+
+                <label>No of Guest</label>
+                <input type="number" name="guest" min="1" size="30"><br><br>
+
+                <label>Special Request</label>
+                <input type="text" name="specialrequest" size="30"><br><br>
+
+                <input type="submit" value="Book Now">
+                <input type="reset" value="Reset Form">
+            </form>
+        </center>
+        <h1>RAJ SEN</h1>
+        <h1>AD NO:2026B01010894</h1>
+    </body>
+</html>
