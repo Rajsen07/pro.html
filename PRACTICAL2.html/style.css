@@ -1,0 +1,98 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7f9;
+  margin: 20px;
+}
+
+/* Main Container */
+.main-box {
+  border: 2px solid #0056b3;
+  border-radius: 15px;
+  background-color: white;
+  overflow: hidden;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Top Header */
+.header {
+  background-color: #0056b3;
+  color: white;
+  padding: 20px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.sub-text {
+  padding: 15px 20px 0 20px;
+  color: #555;
+  margin: 0;
+}
+
+/* Flexbox Container */
+.faculty-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Individual Faculty Card */
+.card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  width: 200px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+/* Hover Effect */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Circular Photo Placeholder */
+.photo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #d9e6f2;
+  margin: 0 auto 15px auto;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 10px 0 5px 0;
+  font-size: 16px;
+}
+
+.card p {
+  margin: 4px 0;
+  font-size: 13px;
+  color: #444;
+}
+
+/* Know More Button */
+.btn {
+  margin-top: 15px;
+  padding: 8px 18px;
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #004499;
+}
